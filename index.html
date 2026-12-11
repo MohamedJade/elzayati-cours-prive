@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cours particuliers de français</title>
+<title>ELZAYATI – Cours privé de français</title>
+<meta name="description" content="Cours particuliers de français à domicile, collège et lycée, seul ou en petit groupe. Brevet et bac de français. Réservation en ligne, paiement InstaPay.">
+<meta property="og:title" content="ELZAYATI – Cours privé de français">
+<meta property="og:description" content="Cours à domicile, collège et lycée, seul ou jusqu'à 5 élèves. Brevet et bac de français. Réservez votre créneau en ligne.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamedjade.github.io/elzayati-cours-prive/">
 <meta name="claude:search" content="Site de cours particuliers de français à domicile pour collégiens et lycéens, seul ou en petit groupe, avec tarifs, réservation de créneaux et paiement par InstaPay. Le visiteur choisit le nombre d'élèves et la durée, voit le prix, réserve puis prévient le professeur par WhatsApp. Style inspiré de Paris : plaques de rue en émail bleu, plan de métro et ticket.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
@@ -314,7 +319,7 @@ const upd = () => {
 };
 dur.addEventListener('change', upd); nb.addEventListener('change', upd); upd();
 
-/* Calendrier Cal.com intégré (fonctionne sur un hébergement classique comme Netlify) */
+/* Calendrier Cal.com intégré (fonctionne sur un hébergement classique comme GitHub Pages) */
 const MIN = () => String(Math.round(parseFloat(dur.value) * 60));
 const setBookHref = () => { book.href = BOOKING_URL + '?duration=' + MIN(); };
 setBookHref();
